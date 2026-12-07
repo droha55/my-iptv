@@ -1,0 +1,35 @@
+﻿#EXTM3U
+#EXTINF:-1 group-title="Не определено",Поток 1 (ID 210)
+https://streaming.skynetconnect.co.za/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 2 (ID 211)
+https://streaming.skynetconnect.co.za/live/211.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 3 (ID 30)
+https://streaming.skynetconnect.co.za/live/30.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 4 (ID 9)
+https://streaming.skynetconnect.co.za/live/9.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 5 (ID 17)
+https://streaming.skynetconnect.co.za/live/17.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 6 (ID 38)
+https://streaming.skynetconnect.co.za/live/38.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 7 (ID 8)
+https://streaming.skynetconnect.co.za/live/8.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 8 (ID 296)
+https://streaming.skynetconnect.co.za/live/296.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 9 (ID 13)
+https://streaming.skynetconnect.co.za/live/13.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 10 (ID 6)
+https://streaming.skynetconnect.co.za/live/6.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 11 (ID 14)
+https://streaming.skynetconnect.co.za/live/14.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 12 (ID 22)
+https://streaming.skynetconnect.co.za/live/22.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 13 (ID 213)
+https://streaming.skynetconnect.co.za/live/213.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 14 (ID 18)
+https://streaming.skynetconnect.co.za/live/18.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 15 (ID 748)
+https://streaming.skynetconnect.co.za/live/748.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 16 (ID 43)
+https://streaming.skynetconnect.co.za/live/43.m3u8
+#EXTINF:-1 group-title="Не определено",Поток 17 (ID 44)
+https://streaming.skynetconnect.co.za/live/44.m3u8
